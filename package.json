@@ -1,0 +1,6 @@
+{
+  "name": "ico-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vercel Edge Function proxy for Google S2 Favicons — accessible in China via ico.example.com"
+}
